@@ -12,6 +12,7 @@
 |[Redis](https://redis.io/)|  [ThatDevOpsGuy](https://www.youtube.com/c/MarcelDempers/playlists) | [Playlist](https://www.youtube.com/watch?v=L3zp347cWNw&list=PLHq1uqvAteVtlgFkmOlIqWro3XP26y_oW)|
 |[Argo Project](https://argoproj.github.io/)|  [DevOpsToolkit](https://www.youtube.com/c/DevOpsToolkit/playlists) | [Playlist](https://www.youtube.com/watch?v=sUPkGChvD54&list=PLyicRj904Z9_dGuNs6AN5Khljjn9ssbQ6)|
 |[Advanced AWS EKS](https://argoproj.github.io/)|  [TheDevOpsSchool](https://www.youtube.com/c/TheDevOpsSchool/playlists) | [Playlist](https://www.youtube.com/watch?v=nUBzGA1W8Rw&list=PLDhScTEBdP8yJ6fiEbCkI4MEofauCd0hV)|
+|[JMeter](https://jmeter.apache.org/)|  [TheDevOpsSchool](https://www.youtube.com/c/TheDevOpsSchool/playlists) | [Playlist](https://www.youtube.com/watch?v=SxKBu8PPkXk&list=PLDhScTEBdP8yNzWSEn9io2DM4Ali0Lr83)|
 
 ## Certifications 
 | Cert | Author | Playlist |
