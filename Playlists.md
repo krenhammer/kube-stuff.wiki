@@ -7,6 +7,7 @@
 | Tool | Description | Playlist |
 | --------------- | --------------- | --------------- |
 |[RabbiMQ](https://www.rabbitmq.com/)|  Lightweight and easy to deploy on premises and in the cloud. It supports multiple messaging protocols. RabbitMQ can be deployed in distributed and federated configurations to meet high-scale, high-availability requirements. | [Playlist -(ThatDevOpsGuy)](https://www.youtube.com/watch?v=jpKysZwllVw&list=PLHq1uqvAteVufR04uKxK-oDRZqFenJLii)
+|[Redis](https://redis.io/)|  Open source (BSD licensed), in-memory data structure store, used as a database, cache, and message broker | [Playlist -(ThatDevOpsGuy)](https://www.youtube.com/watch?v=L3zp347cWNw&list=PLHq1uqvAteVtlgFkmOlIqWro3XP26y_oW)
 
 ## Certifications 
 | Cert | Author | Playlist |
