@@ -10,7 +10,7 @@
 | --------------- | --------------- | --------------- |
 |[RabbiMQ](https://www.rabbitmq.com/)|  [ThatDevOpsGuy](https://www.youtube.com/c/MarcelDempers/playlists) | [Playlist](https://www.youtube.com/watch?v=jpKysZwllVw&list=PLHq1uqvAteVufR04uKxK-oDRZqFenJLii)
 |[Redis](https://redis.io/)|  [ThatDevOpsGuy](https://www.youtube.com/c/MarcelDempers/playlists) | [Playlist](https://www.youtube.com/watch?v=L3zp347cWNw&list=PLHq1uqvAteVtlgFkmOlIqWro3XP26y_oW)|
-|[Argo Project](https://argoproj.github.io/)|  [tDevOpsToolkit](https://www.youtube.com/c/DevOpsToolkit/playlists) | [Playlist](https://www.youtube.com/watch?v=sUPkGChvD54&list=PLyicRj904Z9_dGuNs6AN5Khljjn9ssbQ6)|
+|[Argo Project](https://argoproj.github.io/)|  [DevOpsToolkit](https://www.youtube.com/c/DevOpsToolkit/playlists) | [Playlist](https://www.youtube.com/watch?v=sUPkGChvD54&list=PLyicRj904Z9_dGuNs6AN5Khljjn9ssbQ6)|
 
 ## Certifications 
 | Cert | Author | Playlist |
