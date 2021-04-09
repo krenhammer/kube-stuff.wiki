@@ -18,3 +18,4 @@
 |[Gluu AuthZ/AuthN](https://gluu.org/)|Open source identity components, integrated together and delivered as a stable supported product |[RBAC with Gluu](https://www.youtube.com/watch?v=jb9SEkplG6Y)|
 |[Prometheus Metrics](https://prometheus.io/)|Power your metrics and alerting with a leading open-source monitoring solution |[Prometheus Operator - (ThatDevOpsGuy)](https://www.youtube.com/watch?v=LQpmeb7idt8) |
 |[Falco](https://falco.org/)|the de facto Kubernetes threat detection engine |[Falco Intrusion Detection](https://www.youtube.com/watch?v=rBqBrYESryY&t=796s)|
+|[Traefik Ingress](https://traefik.io/)| Cloud-Native Networking Stack That Just Works. | [Traefik Ingress -(ThatDevOpsGuy)](https://www.youtube.com/watch?v=izWCkcJAzBw)|
