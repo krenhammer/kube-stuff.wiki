@@ -19,3 +19,4 @@
 |[Prometheus Metrics](https://prometheus.io/)|Power your metrics and alerting with a leading open-source monitoring solution |[Prometheus Operator - (ThatDevOpsGuy)](https://www.youtube.com/watch?v=LQpmeb7idt8) |
 |[Falco](https://falco.org/)|the de facto Kubernetes threat detection engine |[Falco Intrusion Detection](https://www.youtube.com/watch?v=rBqBrYESryY&t=796s)|
 |[Traefik Ingress](https://traefik.io/)| Cloud-Native Networking Stack That Just Works. | [Traefik Ingress -(ThatDevOpsGuy)](https://www.youtube.com/watch?v=izWCkcJAzBw)|
+|[Cilium](https://cilium.io/)|eBPF-based Networking, Observability, and Security|[Intro to Cilium](https://www.youtube.com/watch?v=lrP7hk-EW4U)|
