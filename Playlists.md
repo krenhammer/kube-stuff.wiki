@@ -17,6 +17,7 @@
 ## Certifications 
 | Cert | Author | Playlist |
 | --------------- | --------------- | --------------- |
+| [CKA](https://www.cncf.io/certification/cka/) | [BribeByBytes](https://www.youtube.com/c/BribeByBytes/playlists)|[CKA:Whats new for 2021](https://www.youtube.com/watch?v=SppxNM3tIHA)|
 | [CKA](https://www.cncf.io/certification/cka/) | [KodeKloud - (Premium)](https://kodekloud.com/courses/)|[Playlist](https://kodekloud.com/courses/enrolled/539883) |
 |[CKA](https://www.cncf.io/certification/cka/) |[TheDevOpsSchool](https://www.youtube.com/c/TheDevOpsSchool/playlists)| [Playlist](https://www.youtube.com/watch?v=Mx1-x8Gfjow&list=PLDhScTEBdP8xmsJKH_cW2xojyYMDE8uHN)|
 |[AWS Solution Architect](https://aws.amazon.com/certification/certified-solutions-architect-professional/) |[TheDevOpsSchool](https://www.youtube.com/c/TheDevOpsSchool/playlists)| [Playlist](https://www.youtube.com/watch?v=JXP_gpV1-0w&list=PLDhScTEBdP8xYVej9aBdaoUHs6fy9wZXS)|
