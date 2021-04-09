@@ -14,6 +14,7 @@
 |[Advanced AWS EKS](https://argoproj.github.io/)|  [TheDevOpsSchool](https://www.youtube.com/c/TheDevOpsSchool/playlists) | [Playlist](https://www.youtube.com/watch?v=nUBzGA1W8Rw&list=PLDhScTEBdP8yJ6fiEbCkI4MEofauCd0hV)|
 |[JMeter](https://jmeter.apache.org/)|  [TheDevOpsSchool](https://www.youtube.com/c/TheDevOpsSchool/playlists) | [Playlist](https://www.youtube.com/watch?v=SxKBu8PPkXk&list=PLDhScTEBdP8yNzWSEn9io2DM4Ali0Lr83)|
 |[Ansible](https://www.ansible.com/)|  [TheDevOpsSchool](https://www.youtube.com/c/TheDevOpsSchool/playlists) | [Playlist](https://www.youtube.com/watch?v=DpJ_v4C5uQY&list=PLDhScTEBdP8w28re6ij5w0BqWjDgYLhs1)|
+|[Jenkins](https://www.jenkins.io/)|  [TheDevOpsSchool](https://www.youtube.com/c/TheDevOpsSchool/playlists) | [Playlist](https://www.youtube.com/watch?v=kyxFyggDcq0&list=PLDhScTEBdP8xOU2XOoIVLWtZzmr7LTruX)|
 
 ## Certifications 
 | Cert | Author | Playlist |
