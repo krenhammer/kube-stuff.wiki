@@ -1,13 +1,15 @@
 ## Conceptual
-| Tool | Description | Videos |
+| Tool | Author | Videos |
 | --------------- | --------------- | --------------- |
-|[Kubernetes in the Cloud](https://kubernetes.io/)|  Open-source system for automating deployment, scaling, and management of containerized applications| [Playlist -(ThatDevOpsGuy)](https://www.youtube.com/watch?v=3jA9EfkSAUU&list=PLHq1uqvAteVsUhzNBkn-rPzXtPNpJu1-k)
+|[Kubernetes in the Cloud](https://kubernetes.io/)|  [ThatDevOpsGuy](https://www.youtube.com/c/MarcelDempers/playlists)| [Playlist](https://www.youtube.com/watch?v=3jA9EfkSAUU&list=PLHq1uqvAteVsUhzNBkn-rPzXtPNpJu1-k)|
+|[Logging](https://kubernetes.io/)| [ThatDevOpsGuy](https://www.youtube.com/c/MarcelDempers/playlists) | [Playlist](https://www.youtube.com/watch?v=MMVdkzeQ848&list=PLHq1uqvAteVvfDxFW50Mdezk0xum-tyHT)|
+|[Service Mesh](https://kubernetes.io/)| [ThatDevOpsGuy](https://www.youtube.com/c/MarcelDempers/playlists) | [Playlist](https://www.youtube.com/watch?v=rVNPnHeGYBE&list=PLHq1uqvAteVsmxHpGsMjTOROn3i99lzTA)|
 
 ## Products 
-| Tool | Description | Playlist |
+| Tool | Author | Playlist |
 | --------------- | --------------- | --------------- |
-|[RabbiMQ](https://www.rabbitmq.com/)|  Lightweight and easy to deploy on premises and in the cloud. It supports multiple messaging protocols. RabbitMQ can be deployed in distributed and federated configurations to meet high-scale, high-availability requirements. | [Playlist -(ThatDevOpsGuy)](https://www.youtube.com/watch?v=jpKysZwllVw&list=PLHq1uqvAteVufR04uKxK-oDRZqFenJLii)
-|[Redis](https://redis.io/)|  Open source (BSD licensed), in-memory data structure store, used as a database, cache, and message broker | [Playlist -(ThatDevOpsGuy)](https://www.youtube.com/watch?v=L3zp347cWNw&list=PLHq1uqvAteVtlgFkmOlIqWro3XP26y_oW)
+|[RabbiMQ](https://www.rabbitmq.com/)|  [ThatDevOpsGuy](https://www.youtube.com/c/MarcelDempers/playlists) | [Playlist](https://www.youtube.com/watch?v=jpKysZwllVw&list=PLHq1uqvAteVufR04uKxK-oDRZqFenJLii)
+|[Redis](https://redis.io/)|  [ThatDevOpsGuy](https://www.youtube.com/c/MarcelDempers/playlists) | [Playlist](https://www.youtube.com/watch?v=L3zp347cWNw&list=PLHq1uqvAteVtlgFkmOlIqWro3XP26y_oW)
 
 ## Certifications 
 | Cert | Author | Playlist |
