@@ -16,7 +16,7 @@
 |[Hashicorp Vault Secrets](https://www.vaultproject.io/)|Secure, store and tightly control access to tokens, passwords, certificates, encryption keys for protecting secrets and other sensitive data using a UI, CLI, or HTTP API. |[Vault Playlist - (ThatDevOpsGuy)](https://www.youtube.com/watch?v=L_o_CG_AGKA&list=PLHq1uqvAteVtq-NRX3yd1ziA_wJSBu3Oj)|
 |[Kaniko Container Builder](https://github.com/GoogleContainerTools/kaniko)| Tool to build container images from a Dockerfile, inside a container or Kubernetes cluster.|[Kaniko - (DevOpsToolkit)](https://www.youtube.com/watch?v=EgwVQN6GNJg) | 
 |[Gluu AuthZ/AuthN](https://gluu.org/)|Open source identity components, integrated together and delivered as a stable supported product 
-|[Dex RBAC](https://dexidp.io/docs/kubernetes/)| | |
+|[Dex RBAC](https://dexidp.io/docs/kubernetes/)|OpenID Connect| |
 |[RBAC with Gluu](https://www.youtube.com/watch?v=jb9SEkplG6Y)|
 |[Prometheus Metrics](https://prometheus.io/)|Power your metrics and alerting with a leading open-source monitoring solution |[Prometheus Operator - (ThatDevOpsGuy)](https://www.youtube.com/watch?v=LQpmeb7idt8) |
 |[Falco](https://falco.org/)|the de facto Kubernetes threat detection engine |[Falco Intrusion Detection](https://www.youtube.com/watch?v=rBqBrYESryY&t=796s)|
