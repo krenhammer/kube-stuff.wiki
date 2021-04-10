@@ -21,4 +21,4 @@
 |[Traefik Ingress](https://traefik.io/)| Cloud-Native Networking Stack That Just Works. | [Traefik Ingress -(ThatDevOpsGuy)](https://www.youtube.com/watch?v=izWCkcJAzBw)|
 |[Cilium](https://cilium.io/)|eBPF-based Networking, Observability, and Security|[Intro to Cilium](https://www.youtube.com/watch?v=lrP7hk-EW4U)|
 |[Keptn](https://keptn.sh/)|Cloud-native application life-cycle orchestration|[Intro to Keptn -(David McKay)](https://www.youtube.com/watch?v=fjfj97Vb4ds)|
-|[Vitess DB](https://vitess.io/)|A database clustering system for horizontal scaling of MySQL|[Vitess:Stateless Storage](https://www.youtube.com/watch?v=z63dtNj6ctY)|
+|[Vitess DB](https://vitess.io/)|A database clustering system for horizontal scaling of MySQL|[Vitess:Stateless Storage](https://www.youtube.com/watch?v=z63dtNj6ctY), [Gone in 60 Minutes: AKS to GKE](https://www.youtube.com/watch?v=KpygSD-v_ws)|
